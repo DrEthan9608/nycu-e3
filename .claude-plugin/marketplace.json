@@ -1,0 +1,12 @@
+{
+  "name": "nycu-e3",
+  "description": "陽明交大 E3 的 Claude Code 外掛（非官方）",
+  "owner": { "name": "nycu-e3 contributors" },
+  "plugins": [
+    {
+      "name": "nycu-e3",
+      "source": "./plugins/nycu-e3",
+      "description": "問 Claude 就能看 E3 的期限、公告和教材。只能讀，不會交作業。"
+    }
+  ]
+}

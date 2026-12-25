@@ -1,0 +1,11 @@
+{
+  "manifest_version": "0.4",
+  "name": "nycu-e3",
+  "display_name": "陽明交大 E3（非官方）",
+  "version": "0.2.0",
+  "description": "問 Claude 就能看 E3 的期限、公告和教材。只能讀，不會交作業。",
+  "author": { "name": "nycu-e3 contributors" },
+  "license": "MIT",
+  "server": { "type": "uv", "entry_point": "server.py" },
+  "compatibility": { "platforms": ["darwin", "win32"] }
+}

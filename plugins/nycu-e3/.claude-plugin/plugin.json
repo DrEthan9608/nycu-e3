@@ -1,0 +1,17 @@
+{
+  "name": "nycu-e3",
+  "version": "0.2.0",
+  "description": "陽明交大 E3：期限、公告、教材。只能讀，不會交作業。非官方。",
+  "license": "MIT",
+  "keywords": [
+    "nycu",
+    "e3",
+    "moodle",
+    "mcp"
+  ],
+  "author": {
+    "name": "nycu-e3 contributors"
+  },
+  "homepage": "https://github.com/DrEthan9608/nycu-e3",
+  "repository": "https://github.com/DrEthan9608/nycu-e3"
+}
