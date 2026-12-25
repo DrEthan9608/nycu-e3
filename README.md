@@ -16,49 +16,19 @@
 
 網頁版和手機版只能連架在網路上的伺服器，連不到你的電腦。要支援它們，就要有人架一台伺服器保管大家的 E3 登入身分，出事會很嚴重，所以這個專案不做。
 
-## 給 AI 看的無腦安裝（把這個網址貼給你的 AI 就好）
+## 安裝
 
-如果你使用的是 **Claude Code、Antigravity、Cursor、Windsurf、Cline、Gemini CLI** 等本機 AI 代理，可以直接把這個網址貼給它並說「幫我安裝這個 E3 外掛」。
-
-> **給 AI 代理的安裝指引（AI Agent Instructions）：**
-> 請依使用者目前使用的環境選擇對應方式安裝，**不要叫使用者手動解壓縮或改程式碼**：
-> 1. **偵測 Python 指令**：先檢查系統可用的 Python 3.9+ 指令（Linux/macOS 通常是 `python3`；Windows 通常是 `python` 或 `py -3`，`python3` 在 Windows 上可能會失敗）。
-> 2. **Claude Code**：請使用者執行（或依環境引導執行）：
->    ```text
->    /plugin marketplace add DrEthan9608/nycu-e3
->    /plugin install nycu-e3@nycu-e3
->    ```
-> 3. **Antigravity**：將此儲存庫 clone 到本機資料夾（例如 `~/.local/share/nycu-e3` 或暫存目錄），再執行：
->    ```bash
->    git clone --depth 1 https://github.com/DrEthan9608/nycu-e3 ~/.local/share/nycu-e3
->    agy plugin install ~/.local/share/nycu-e3/plugins/nycu-e3
->    ```
-> 4. **其他支援標準 MCP 的工具（Cursor / Windsurf / Cline / Gemini CLI 等）**：
->    將儲存庫 clone 到固定路徑（例如 `~/.local/share/nycu-e3`），並在該工具的 MCP 設定加入以下設定（Windows 請將 `"python3"` 換成步驟 1 測到的 `python` 或 `py`）：
->    ```json
->    {
->      "mcpServers": {
->        "e3": {
->          "command": "python3",
->          "args": ["-I", "/你的絕對路徑/nycu-e3/plugins/nycu-e3/server.py"]
->        }
->      }
->    }
->    ```
-> 5. 裝好後提醒使用者：直接問「E3 有什麼要交」就會跳出登入頁，**絕對不要在對話裡詢問或輸入 E3 密碼**。
-
-## 手動安裝
-
-除了 Claude 電腦版，都要先有 Python 3.9 以上。在終端機打 `python3 --version`（Windows 通常是 `python --version` 或 `py -3 --version`）可以確認。Windows 目前尚未完整實測，若外掛預設的 `python3` 在 Windows 無法啟動，請改用 `python`。
+把這個網址貼給你的 AI（Claude Code / Antigravity / Cursor），它就會照下面的指令幫你裝。除了 Claude 電腦版，都要先有 Python 3.9 以上（Windows 常見指令是 `python` 或 `py -3`，若預設 `python3` 無法啟動請改用 `python`）。
 
 **Claude Code**：在對話裡打
 
     /plugin marketplace add DrEthan9608/nycu-e3
     /plugin install nycu-e3@nycu-e3
 
-**Antigravity**：下載這個專案、解壓縮，在那個資料夾開終端機跑
+**Antigravity**：在終端機跑
 
-    agy plugin install ./plugins/nycu-e3
+    git clone --depth 1 https://github.com/DrEthan9608/nycu-e3 ~/.local/share/nycu-e3
+    agy plugin install ~/.local/share/nycu-e3/plugins/nycu-e3
 
 **ChatGPT 電腦版、Codex CLI**：在終端機跑
 
